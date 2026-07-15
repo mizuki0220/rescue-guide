@@ -76,34 +76,34 @@ export default function Unconscious() {
                 <div className="mt-4 space-y-4">
 
                     <div className="flex items-center justify-between rounded-lg bg-green-50 p-3">
-                    <div>
-                        <p className="font-bold text-green-700">
-                        呼吸がある場合
-                        </p>
+                        <div>
+                            <p className="font-bold text-green-700">
+                            呼吸がある場合
+                            </p>
 
-                        <p className="text-sm">
-                        回復体位にして様子を観察
-                        </p>
-                    </div>
+                            <p className="text-sm">
+                            回復体位にして様子を観察
+                            </p>
+                        </div>
 
-                    <Link
-                        to="/guide/recoveryPosition"
-                        className="rounded-lg bg-green-600 px-4 py-2 font-bold text-white"
-                    >
-                        やり方
-                    </Link>
-                    </div>
+                        <Link
+                            to="/guide/recoveryPosition"
+                            className="rounded-lg bg-green-600 px-4 py-2 font-bold text-white"
+                        >
+                            やり方
+                        </Link>
+                        </div>
 
-                    <div className="flex items-center justify-between rounded-lg bg-red-50 p-3">
-                    <div>
-                        <p className="font-bold text-red-700">
-                        呼吸がない・分からない場合
-                        </p>
+                        <div className="flex items-center justify-between rounded-lg bg-red-50 p-3">
+                        <div>
+                            <p className="font-bold text-red-700">
+                            呼吸がない・分からない場合
+                            </p>
 
-                        <p className="text-sm">
-                        心臓マッサージを開始する
-                        </p>
-                    </div>
+                            <p className="text-sm">
+                            心臓マッサージを開始する
+                            </p>
+                        </div>
 
                         <Link
                             to="/guide/cpr"

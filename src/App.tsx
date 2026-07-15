@@ -4,6 +4,7 @@ import Unconscious from "./pages/Unconscious";
 import CPR from "./pages/CPR";
 import RecoveryPosition from "./pages/Recovery-position"
 import AED from "./pages/AED";
+import Bleeding from "./pages/Bleeding";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path="/guide/cpr" element={<CPR />} />
         <Route path="/guide/recoveryPosition" element={<RecoveryPosition />} />
         <Route path="/guide/aed" element={<AED />} />
+        <Route path="/guide/bleeding" element={<Bleeding />} />
       </Routes>
     </BrowserRouter>
   );
